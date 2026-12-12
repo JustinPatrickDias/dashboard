@@ -1,0 +1,838 @@
+[
+  {
+    "name": "Animation World Network",
+    "url": "https://awn.com",
+    "category": "Animation"
+  },
+  {
+    "name": "Cuberto",
+    "url": "https://cuberto.com",
+    "category": "Web Design"
+  },
+  {
+    "name": "Eyecandy",
+    "url": "https://eyecannndy.com",
+    "category": "Animation"
+  },
+  {
+    "name": "Greyscalegorilla",
+    "url": "https://greyscalegorilla.com",
+    "category": "Animation"
+  },
+  {
+    "name": "Lovers of Motion",
+    "url": "https://loversofmotion.com",
+    "category": "Animation"
+  },
+  {
+    "name": "Lyrical Motion",
+    "url": "https://lyricalmotion.com",
+    "category": "Animation"
+  },
+  {
+    "name": "Mixed Parts",
+    "url": "https://mixedparts.com",
+    "category": "Animation"
+  },
+  {
+    "name": "Motionographer",
+    "url": "https://motionographer.com",
+    "category": "Animation"
+  },
+  {
+    "name": "Render Weekly",
+    "url": "https://renderweekly.com",
+    "category": "Animation"
+  },
+  {
+    "name": "School of Motion",
+    "url": "https://schoolofmotion.com",
+    "category": "Animation"
+  },
+  {
+    "name": "Stash Media",
+    "url": "https://stashmedia.tv",
+    "category": "Animation"
+  },
+  {
+    "name": "The Art of the Title",
+    "url": "https://artofthetitle.com",
+    "category": "Animation"
+  },
+  {
+    "name": "The Rookies",
+    "url": "https://therookies.co",
+    "category": "Animation"
+  },
+  {
+    "name": "Vimeo Staff Picks",
+    "url": "https://vimeo.com/staffpicks",
+    "category": "Animation"
+  },
+  {
+    "name": "Wine After Coffee",
+    "url": "https://vimeo.com",
+    "category": "Animation"
+  },
+  {
+    "name": "ArchDaily",
+    "url": "https://archdaily.com",
+    "category": "Architecture"
+  },
+  {
+    "name": "Architizer",
+    "url": "https://architizer.com",
+    "category": "Architecture"
+  },
+  {
+    "name": "Cabin Porn",
+    "url": "https://cabinporn.com",
+    "category": "Architecture"
+  },
+  {
+    "name": "Cereal Magazine",
+    "url": "https://readcereal.com",
+    "category": "Architecture"
+  },
+  {
+    "name": "Design Milk",
+    "url": "https://design-milk.com",
+    "category": "Architecture"
+  },
+  {
+    "name": "Designboom",
+    "url": "https://designboom.com",
+    "category": "Architecture"
+  },
+  {
+    "name": "Dezeen",
+    "url": "https://dezeen.com",
+    "category": "Architecture"
+  },
+  {
+    "name": "Divisare",
+    "url": "https://divisare.com",
+    "category": "Architecture"
+  },
+  {
+    "name": "Dwell",
+    "url": "https://dwell.com",
+    "category": "Architecture"
+  },
+  {
+    "name": "Kinfolk",
+    "url": "https://kinfolk.com",
+    "category": "Architecture"
+  },
+  {
+    "name": "Leibal",
+    "url": "https://leibal.com",
+    "category": "Architecture"
+  },
+  {
+    "name": "Minimalissimo",
+    "url": "https://minimalissimo.com",
+    "category": "Architecture"
+  },
+  {
+    "name": "The Local Project",
+    "url": "https://thelocalproject.com.au",
+    "category": "Architecture"
+  },
+  {
+    "name": "Wallpaper*",
+    "url": "https://wallpaper.com",
+    "category": "Architecture"
+  },
+  {
+    "name": "Yellowtrace",
+    "url": "https://yellowtrace.com.au",
+    "category": "Architecture"
+  },
+  {
+    "name": "BP&O",
+    "url": "https://bpando.org",
+    "category": "Branding"
+  },
+  {
+    "name": "Brand New",
+    "url": "https://underconsideration.com/brandnew",
+    "category": "Branding"
+  },
+  {
+    "name": "Identity Designed",
+    "url": "https://identitydesigned.com",
+    "category": "Branding"
+  },
+  {
+    "name": "Logo Lounge",
+    "url": "https://logolounge.com",
+    "category": "Branding"
+  },
+  {
+    "name": "Lovely Package",
+    "url": "https://lovelypackage.com",
+    "category": "Branding"
+  },
+  {
+    "name": "Packaging of the World",
+    "url": "https://packagingoftheworld.com",
+    "category": "Branding"
+  },
+  {
+    "name": "The Brand Identity",
+    "url": "https://thebrandidentity.com",
+    "category": "Branding"
+  },
+  {
+    "name": "The Dieline",
+    "url": "https://thedieline.com",
+    "category": "Branding"
+  },
+  {
+    "name": "Cinemorgue",
+    "url": "https://cinemorgue.com",
+    "category": "Cinema"
+  },
+  {
+    "name": "Film Grab",
+    "url": "https://film-grab.com",
+    "category": "Cinema"
+  },
+  {
+    "name": "Movie Screencaps",
+    "url": "https://movie-screencaps.com",
+    "category": "Cinema"
+  },
+  {
+    "name": "ShotDeck",
+    "url": "https://shotdeck.com",
+    "category": "Cinema"
+  },
+  {
+    "name": "Adobe Color",
+    "url": "https://color.adobe.com",
+    "category": "Color Palette"
+  },
+  {
+    "name": "Color Hunt",
+    "url": "https://colorhunt.co",
+    "category": "Color Palette"
+  },
+  {
+    "name": "Colormind",
+    "url": "https://colormind.io",
+    "category": "Color Palette"
+  },
+  {
+    "name": "Coolors",
+    "url": "https://coolors.co",
+    "category": "Color Palette"
+  },
+  {
+    "name": "Happy Hues",
+    "url": "https://happyhues.co",
+    "category": "Color Palette"
+  },
+  {
+    "name": "Khroma",
+    "url": "https://khroma.co",
+    "category": "Color Palette"
+  },
+  {
+    "name": "Muzli Colors",
+    "url": "https://colors.muz.li",
+    "category": "Color Palette"
+  },
+  {
+    "name": "Paletton",
+    "url": "https://paletton.com",
+    "category": "Color Palette"
+  },
+  {
+    "name": "Picular",
+    "url": "https://picular.co",
+    "category": "Color Palette"
+  },
+  {
+    "name": "Saatchi Art",
+    "url": "https://saatchiart.com",
+    "category": "Color Palette"
+  },
+  {
+    "name": "Same Energy",
+    "url": "https://same.energy",
+    "category": "Color Palette"
+  },
+  {
+    "name": "Art Blocks",
+    "url": "https://artblocks.io",
+    "category": "Experimental"
+  },
+  {
+    "name": "Creative Applications Network",
+    "url": "https://creativeapplications.net",
+    "category": "Experimental"
+  },
+  {
+    "name": "Electric Objects (Archive)",
+    "url": "https://archive.org",
+    "category": "Experimental"
+  },
+  {
+    "name": "fxhash",
+    "url": "https://fxhash.xyz",
+    "category": "Experimental"
+  },
+  {
+    "name": "Generative Hut",
+    "url": "https://generativehut.com",
+    "category": "Experimental"
+  },
+  {
+    "name": "OpenProcessing",
+    "url": "https://openprocessing.org",
+    "category": "Experimental"
+  },
+  {
+    "name": "Processing Foundation",
+    "url": "https://processingfoundation.org",
+    "category": "Experimental"
+  },
+  {
+    "name": "Rhizome",
+    "url": "https://rhizome.org",
+    "category": "Experimental"
+  },
+  {
+    "name": "The Coding Train",
+    "url": "https://thecodingtrain.com",
+    "category": "Experimental"
+  },
+  {
+    "name": "A Magazine Curated By",
+    "url": "https://amagazinecuratedby.com",
+    "category": "Fashion"
+  },
+  {
+    "name": "Another Magazine",
+    "url": "https://anothermag.com",
+    "category": "Fashion"
+  },
+  {
+    "name": "Dazed",
+    "url": "https://dazeddigital.com",
+    "category": "Fashion"
+  },
+  {
+    "name": "Fashionista",
+    "url": "https://fashionista.com",
+    "category": "Fashion"
+  },
+  {
+    "name": "Highsnobiety",
+    "url": "https://highsnobiety.com",
+    "category": "Fashion"
+  },
+  {
+    "name": "Hypebeast",
+    "url": "https://hypebeast.com",
+    "category": "Fashion"
+  },
+  {
+    "name": "i-D",
+    "url": "https://i-d.vice.com",
+    "category": "Fashion"
+  },
+  {
+    "name": "NOWNESS",
+    "url": "https://nowness.com",
+    "category": "Fashion"
+  },
+  {
+    "name": "SHOWstudio",
+    "url": "https://showstudio.com",
+    "category": "Fashion"
+  },
+  {
+    "name": "The Fashionisto",
+    "url": "https://thefashionisto.com",
+    "category": "Fashion"
+  },
+  {
+    "name": "The Impression",
+    "url": "https://theimpression.com",
+    "category": "Fashion"
+  },
+  {
+    "name": "Vogue Runway",
+    "url": "https://vogue.com/fashion-shows",
+    "category": "Fashion"
+  },
+  {
+    "name": "Artsy",
+    "url": "https://artsy.net",
+    "category": "Fine Art"
+  },
+  {
+    "name": "Artvee",
+    "url": "https://artvee.com",
+    "category": "Fine Art"
+  },
+  {
+    "name": "Europeana",
+    "url": "https://europeana.eu",
+    "category": "Fine Art"
+  },
+  {
+    "name": "Google Arts & Culture",
+    "url": "https://artsandculture.google.com",
+    "category": "Fine Art"
+  },
+  {
+    "name": "Museum of Modern Art (MoMA)",
+    "url": "https://moma.org",
+    "category": "Fine Art"
+  },
+  {
+    "name": "National Gallery of Art (Washington)",
+    "url": "https://nga.gov",
+    "category": "Fine Art"
+  },
+  {
+    "name": "National Gallery, London",
+    "url": "https://nationalgallery.org.uk",
+    "category": "Fine Art"
+  },
+  {
+    "name": "Rijksmuseum",
+    "url": "https://rijksmuseum.nl",
+    "category": "Fine Art"
+  },
+  {
+    "name": "Smithsonian Open Access",
+    "url": "https://si.edu/openaccess",
+    "category": "Fine Art"
+  },
+  {
+    "name": "Tate",
+    "url": "https://tate.org.uk",
+    "category": "Fine Art"
+  },
+  {
+    "name": "The Getty",
+    "url": "https://getty.edu",
+    "category": "Fine Art"
+  },
+  {
+    "name": "The Metropolitan Museum of Art",
+    "url": "https://metmuseum.org",
+    "category": "Fine Art"
+  },
+  {
+    "name": "WikiArt",
+    "url": "https://wikiart.org",
+    "category": "Fine Art"
+  },
+  {
+    "name": "Abduzeedo",
+    "url": "https://abduzeedo.com",
+    "category": "General"
+  },
+  {
+    "name": "Are.na",
+    "url": "https://are.na",
+    "category": "General"
+  },
+  {
+    "name": "Awwwards",
+    "url": "https://awwwards.com",
+    "category": "General"
+  },
+  {
+    "name": "Behance",
+    "url": "https://behance.net",
+    "category": "General"
+  },
+  {
+    "name": "Cool Hunting",
+    "url": "https://coolhunting.com",
+    "category": "General"
+  },
+  {
+    "name": "Cosmos",
+    "url": "https://cosmos.so",
+    "category": "General"
+  },
+  {
+    "name": "Creative Boom",
+    "url": "https://creativeboom.com",
+    "category": "General"
+  },
+  {
+    "name": "Curated.design",
+    "url": "https://curated.design",
+    "category": "General"
+  },
+  {
+    "name": "Designspiration",
+    "url": "https://designspiration.com",
+    "category": "General"
+  },
+  {
+    "name": "Dribbble",
+    "url": "https://dribbble.com",
+    "category": "General"
+  },
+  {
+    "name": "Fubiz",
+    "url": "https://fubiz.net",
+    "category": "General"
+  },
+  {
+    "name": "Httpster",
+    "url": "https://httpster.net",
+    "category": "General"
+  },
+  {
+    "name": "Hyperallergic",
+    "url": "https://hyperallergic.com",
+    "category": "General"
+  },
+  {
+    "name": "Ignant",
+    "url": "https://ignant.com",
+    "category": "General"
+  },
+  {
+    "name": "Inspirationde",
+    "url": "https://inspirationde.com",
+    "category": "General"
+  },
+  {
+    "name": "It's Nice That",
+    "url": "https://itsnicethat.com",
+    "category": "General"
+  },
+  {
+    "name": "Lapa Ninja",
+    "url": "https://lapa.ninja",
+    "category": "General"
+  },
+  {
+    "name": "Mindsparkle Mag",
+    "url": "https://mindsparklemag.com",
+    "category": "General"
+  },
+  {
+    "name": "Muzli",
+    "url": "https://muz.li",
+    "category": "General"
+  },
+  {
+    "name": "NotCot",
+    "url": "https://notcot.org",
+    "category": "General"
+  },
+  {
+    "name": "Pinterest",
+    "url": "https://pinterest.com",
+    "category": "General"
+  },
+  {
+    "name": "SiteInspire",
+    "url": "https://siteinspire.com",
+    "category": "General"
+  },
+  {
+    "name": "Talenthouse",
+    "url": "https://talenthouse.com",
+    "category": "General"
+  },
+  {
+    "name": "The Great Discontent",
+    "url": "https://thegreatdiscontent.com",
+    "category": "General"
+  },
+  {
+    "name": "The Inspiration Grid",
+    "url": "https://theinspirationgrid.com",
+    "category": "General"
+  },
+  {
+    "name": "Trendland",
+    "url": "https://trendland.com",
+    "category": "General"
+  },
+  {
+    "name": "We Heart",
+    "url": "https://weheart.co.uk",
+    "category": "General"
+  },
+  {
+    "name": "WePresent (by WeTransfer)",
+    "url": "https://wepresent.wetransfer.com",
+    "category": "General"
+  },
+  {
+    "name": "ArtStation",
+    "url": "https://artstation.com",
+    "category": "Illustration"
+  },
+  {
+    "name": "Booooooom",
+    "url": "https://booooooom.com",
+    "category": "Illustration"
+  },
+  {
+    "name": "Cargo Collective",
+    "url": "https://cargocollective.com",
+    "category": "Illustration"
+  },
+  {
+    "name": "Character Design References",
+    "url": "https://characterdesignreferences.com",
+    "category": "Illustration"
+  },
+  {
+    "name": "Colossal",
+    "url": "https://thisiscolossal.com",
+    "category": "Illustration"
+  },
+  {
+    "name": "DeviantArt",
+    "url": "https://deviantart.com",
+    "category": "Illustration"
+  },
+  {
+    "name": "Doodlers Anonymous",
+    "url": "https://doodlersanonymous.com",
+    "category": "Illustration"
+  },
+  {
+    "name": "Drawabox",
+    "url": "https://drawabox.com",
+    "category": "Illustration"
+  },
+  {
+    "name": "Ello",
+    "url": "https://ello.co",
+    "category": "Illustration"
+  },
+  {
+    "name": "Hi-Fructose",
+    "url": "https://hifructose.com",
+    "category": "Illustration"
+  },
+  {
+    "name": "Illozoo",
+    "url": "https://illozoo.com",
+    "category": "Illustration"
+  },
+  {
+    "name": "Illustration Age",
+    "url": "https://illustrationage.com",
+    "category": "Illustration"
+  },
+  {
+    "name": "Juxtapoz Magazine",
+    "url": "https://juxtapoz.com",
+    "category": "Illustration"
+  },
+  {
+    "name": "Muddy Colors",
+    "url": "https://muddycolors.com",
+    "category": "Illustration"
+  },
+  {
+    "name": "Picame",
+    "url": "https://picame.com",
+    "category": "Illustration"
+  },
+  {
+    "name": "Pixiv",
+    "url": "https://pixiv.net",
+    "category": "Illustration"
+  },
+  {
+    "name": "Society6",
+    "url": "https://society6.com",
+    "category": "Illustration"
+  },
+  {
+    "name": "Socks Studio",
+    "url": "https://socks-studio.com",
+    "category": "Illustration"
+  },
+  {
+    "name": "The Illustration Department",
+    "url": "https://theillustrationdepartment.com",
+    "category": "Illustration"
+  },
+  {
+    "name": "Wrap Magazine",
+    "url": "https://wrapmagazine.com",
+    "category": "Illustration"
+  },
+  {
+    "name": "Patternbank",
+    "url": "https://patternbank.com",
+    "category": "Pattern/Texture"
+  },
+  {
+    "name": "Subtle Patterns (archive)",
+    "url": "https://toptal.com/designers/subtlepatterns",
+    "category": "Pattern/Texture"
+  },
+  {
+    "name": "Texture King",
+    "url": "https://textureking.com",
+    "category": "Pattern/Texture"
+  },
+  {
+    "name": "500px",
+    "url": "https://500px.com",
+    "category": "Photography"
+  },
+  {
+    "name": "American Suburb X",
+    "url": "https://americansuburbx.com",
+    "category": "Photography"
+  },
+  {
+    "name": "Aperture",
+    "url": "https://aperture.org",
+    "category": "Photography"
+  },
+  {
+    "name": "British Journal of Photography",
+    "url": "https://bjp-online.com",
+    "category": "Photography"
+  },
+  {
+    "name": "Burn Magazine",
+    "url": "https://burnmagazine.org",
+    "category": "Photography"
+  },
+  {
+    "name": "Cover Junkie",
+    "url": "https://coverjunkie.com",
+    "category": "Photography"
+  },
+  {
+    "name": "Feature Shoot",
+    "url": "https://featureshoot.com",
+    "category": "Photography"
+  },
+  {
+    "name": "Flickr",
+    "url": "https://flickr.com",
+    "category": "Photography"
+  },
+  {
+    "name": "Format",
+    "url": "https://format.com/magazine",
+    "category": "Photography"
+  },
+  {
+    "name": "LensCulture",
+    "url": "https://lensculture.com",
+    "category": "Photography"
+  },
+  {
+    "name": "Magnum Photos",
+    "url": "https://magnumphotos.com",
+    "category": "Photography"
+  },
+  {
+    "name": "National Geographic Photography",
+    "url": "https://nationalgeographic.com/photography",
+    "category": "Photography"
+  },
+  {
+    "name": "Paper Journal",
+    "url": "https://paper-journal.com",
+    "category": "Photography"
+  },
+  {
+    "name": "PhMuseum",
+    "url": "https://phmuseum.com",
+    "category": "Photography"
+  },
+  {
+    "name": "Phroom Magazine",
+    "url": "https://phroommagazine.com",
+    "category": "Photography"
+  },
+  {
+    "name": "The Photographic Journal",
+    "url": "https://thephotographicjournal.com",
+    "category": "Photography"
+  },
+
+  {
+    "name": "VSCO",
+    "url": "https://vsco.co",
+    "category": "Photography"
+  },
+  {
+    "name": "World Press Photo",
+    "url": "https://worldpressphoto.org",
+    "category": "Photography"
+  },
+  {
+    "name": "Gallery1988",
+    "url": "https://galleryeightnine.com",
+    "category": "Posters & Street Art"
+  },
+  {
+    "name": "PosterSpy",
+    "url": "https://posterspy.com",
+    "category": "Posters & Street Art"
+  },
+  {
+    "name": "Widewalls",
+    "url": "https://widewalls.ch",
+    "category": "Posters & Street Art"
+  },
+  {
+    "name": "Communication Arts",
+    "url": "https://commarts.com",
+    "category": "Print Design"
+  },
+  {
+    "name": "Deck.gallery",
+    "url": "https://deck.gallery",
+    "category": "Print Design"
+  },
+  {
+    "name": "Print Magazine",
+    "url": "https://printmag.com",
+    "category": "Print Design"
+  },
+  {
+    "name": "Visual Journal",
+    "url": "https://visualjournal.it",
+    "category": "Print Design"
+  },
+  {
+    "name": "Unsplash",
+    "url": "https://unsplash.com",
+    "category": "Free Stock"
+  },
+  {
+    "name": "Pexels",
+    "url": "https://pexels.com",
+    "category": "Free Stock"
+  },
+  {
+    "name": "Pixabay",
+    "url": "https://pixabay.com",
+    "category": "Free Stock"
+  },
+  {
+    "name": "Freesound.org",
+    "url": "https://freesound.org",
+    "category": "Free Stock"
+  }
+]
